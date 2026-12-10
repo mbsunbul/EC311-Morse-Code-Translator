@@ -9,7 +9,7 @@
 
 [Final PowerPoint presentation](EC311%20Final%20Presentation.pptx)
 
-[Demo](#demo-video) · [How it works](#how-it-works) · [Setup](#setup) · [Controls](#board-controls) · [Testing](#testing) · [Challenges and Successes](#challenges-and-successes) · [Repository](#repository-layout) · [AI Use](#ai-use)
+[Demo](#demo-video) · [How it works](#how-it-works) · [Created vs. Implemented](#created-vs-implemented) · [Setup](#setup) · [Controls](#board-controls) · [Testing](#testing) · [Challenges and Successes](#challenges-and-successes) · [Repository](#repository-layout) · [AI Use](#ai-use)
 
 ## Demo video
 
@@ -37,6 +37,26 @@ See [system architecture](docs/architecture.md) for the two signal paths and the
 - **Lookup tables.** Slide 9's notes describe the lookup in reverse. The implementation has two separate tables with matching Morse mappings, one to decode and one to encode.
 - **Python status.** Slide 16 lists Python as in progress. The Python interface was later verified as part of the complete system on the FPGA board.
 - **Timing and reset.** As shown on slide 16, separate dot and dash buttons replace telegraph press timing. The board's active-low CPU Reset is inverted in the top module because the design uses active-high reset.
+
+## Created vs. Implemented
+
+### What We Implemented
+
+- Standard Morse code encoding and decoding.
+- UART serial communication at 9600 baud.
+- Standard Morse code timing for dots, dashes, and pauses.
+- Digital logic concepts covered in EC311, including finite state machines, registers, multiplexers, and combinational logic.
+- Existing Python libraries for serial communication and audio playback.
+
+### What We Created
+
+- A project-specific system architecture integrating both directions of Morse code translation.
+- A button-based input and LED feedback system designed for our FPGA.
+- A control FSM and message storage system tailored to our translator.
+- A custom message framing scheme for exchanging English and Morse messages between the FPGA and laptop.
+- An integrated hardware and software interface supporting text input, translation, display, and audio playback.
+
+Our main design contribution was not inventing a new communication standard or translation algorithm, but designing and integrating existing technologies into a functional two-way FPGA Morse code translator.
 
 ## Setup
 
