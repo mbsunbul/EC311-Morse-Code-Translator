@@ -9,7 +9,7 @@
 
 [Final PowerPoint presentation](EC311%20Final%20Presentation.pptx)
 
-[Demo](#demo-video) · [How it works](#how-it-works) · [Setup](#setup) · [Controls](#board-controls) · [Testing](#testing) · [Repository](#repository-layout) · [AI Use](#ai-use)
+[Demo](#demo-video) · [How it works](#how-it-works) · [Setup](#setup) · [Controls](#board-controls) · [Testing](#testing) · [Challenges and Successes](#challenges-and-successes) · [Repository](#repository-layout) · [AI Use](#ai-use)
 
 ## Demo video
 
@@ -92,6 +92,23 @@ The [results](results/README.md) include four simulation logs, a waveform drawn 
 
 To reproduce the simulations, put Tcl 8.6+ and the Vivado tools on PATH and run `tclsh (Resolve-Path vivado/simulate.tcl).Path`. In Vivado, you can also add [testbenches/](testbenches/) as Simulation Sources and run each bench as the simulation top. See [troubleshooting](docs/troubleshooting.md) for common setup issues.
 
+## Challenges and Successes
+
+### Challenges
+
+One of our main challenges was integrating the three sections of our project, since we initially worked on them separately. We had to make sure that our modules were compatible and that signals were being passed correctly between them.
+
+Another challenge was establishing communication between the FPGA and the Python interface through UART, particularly when expanding our project from a one-way decoder to a two-way translator. We also encountered issues in Vivado during development that required debugging and modifications to our code.
+
+### Successes
+
+- Expanded our original Morse code decoder into a two-way Morse code translator.
+- Successfully integrated our three individual sections into one complete design.
+- Implemented Morse code audio playback through the Python interface.
+- Verified our design through Verilog testbenches and successfully generated the FPGA bitstream while meeting timing requirements.
+
+Overall, this project allowed us to apply several concepts we learned throughout EC311, including finite state machines, registers, combinational logic, and sequential logic, while also gaining experience with hardware and software integration.
+
 ## Repository layout
 
 | Path | Contents |
@@ -107,4 +124,8 @@ To reproduce the simulations, put Tcl 8.6+ and the Vivado tools on PATH and run 
 
 ## AI Use
 
-Throughout the development of our project, we used AI tools such as ChatGPT and Codex to assist with our individual sections, integrate our modules into a complete system, and troubleshoot issues that arose during development. AI also helped us improve portions of our code, debug integration and communication issues, and organize and document our final project.
+Throughout the development of our project, we used AI tools such as ChatGPT, Claude, and Codex to assist with code generation, debugging, and integration. Since we initially worked on our three sections separately, AI was particularly helpful when combining our individual modules, resolving compatibility issues, and making sure the different sections communicated correctly.
+
+We also used AI to help troubleshoot issues in Vivado, develop testbenches, understand simulation results, and improve communication between the FPGA and the Python interface.
+
+Additionally, AI helped us better understand parts of our implementation, explore different solutions to problems we encountered, and identify areas that needed further development or improvement.
