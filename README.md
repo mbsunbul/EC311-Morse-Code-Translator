@@ -35,7 +35,7 @@ See [system architecture](docs/architecture.md) for the two signal paths and the
 
 - **Characters.** Slides 5 and 16 list letters and digits. The FPGA button path decodes A–Z and 0–9. The laptop path accepts A–Z and spaces because both Python and the UART bridge filter the input. An invalid nonempty button sequence is stored as `?`.
 - **Lookup tables.** Slide 9's notes describe the lookup in reverse. The implementation has two separate tables with matching Morse mappings, one to decode and one to encode.
-- **Python status.** Slide 16 lists Python as in progress. The supplied script was checked with a mocked serial port. The repository evidence does not include an end-to-end board run.
+- **Python status.** Slide 16 lists Python as in progress. The Python interface was later verified as part of the complete system on the FPGA board.
 - **Timing and reset.** As shown on slide 16, separate dot and dash buttons replace telegraph press timing. The board's active-low CPU Reset is inverted in the top module because the design uses active-high reset.
 
 ## Setup
@@ -51,7 +51,7 @@ vivado -mode batch -source (Resolve-Path vivado/build.tcl).Path
 vivado -mode batch -source (Resolve-Path vivado/program.tcl).Path
 ```
 
-The build writes `build/implementation/morse_nexys4_top.bit`. The second command needs the connected FPGA powered on. That programming step is pending a live board check.
+The build writes `build/implementation/morse_nexys4_top.bit`. The second command needs the connected FPGA powered on.
 
 ### Manual Vivado setup
 
@@ -88,7 +88,8 @@ The [results](results/README.md) include four simulation logs, a waveform drawn 
 
 - **Simulation.** The self-checking bidirectional UART bench passed. The other three benches produced the expected traces for the control FSM, letter builder, and button-to-storage path.
 - **FPGA build.** Vivado 2024.1 generated a bitstream. At 100 MHz, worst setup slack was **+3.419 ns** and worst hold slack was **+0.104 ns**. The build used **1,034 LUTs** and **1,247 flip-flops**, with zero block RAM and DSPs. See the results for the configuration-voltage and synthesis warnings.
-- **Laptop.** The mocked serial test checked the frame format, input limits, parsing, and timing requested for audio. Real USB UART and audio still need a live check.
+- **Laptop.** The mocked serial test checked the frame format, input limits, parsing, and timing requested for audio.
+- **Hardware verification.** The complete system was successfully tested on the Nexys A7-100T FPGA, including both translation directions, USB UART communication, and Morse code audio playback.
 
 To reproduce the simulations, put Tcl 8.6+ and the Vivado tools on PATH and run `tclsh (Resolve-Path vivado/simulate.tcl).Path`. In Vivado, you can also add [testbenches/](testbenches/) as Simulation Sources and run each bench as the simulation top. See [troubleshooting](docs/troubleshooting.md) for common setup issues.
 

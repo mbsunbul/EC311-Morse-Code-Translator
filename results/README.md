@@ -1,6 +1,6 @@
 # Verification results
 
-The evidence below comes from Vivado 2024.1 and a Python mock of the existing host interface. The verification covers behavioral simulation, the constrained FPGA build, and software packet handling. Physical board operation, actual USB UART traffic, and audible output still require a live check.
+The evidence below comes from Vivado 2024.1 and a Python mock of the existing host interface. The verification covers behavioral simulation, the constrained FPGA build, and software packet handling. The completed system was also tested on the Nexys A7-100T FPGA in both translation directions, including USB UART communication and Morse code audio playback.
 
 ## Behavioral simulation
 
