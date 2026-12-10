@@ -13,7 +13,9 @@
 
 ## Demo video
 
-**Demo video link pending.**
+[Watch our final project demonstration](https://drive.google.com/file/d/1mNIIQFmQeXoWQExyEcc5HJdj-qXewGZA/view)
+
+The video includes a live demonstration of both translation directions and a walkthrough of our three main project sections.
 
 ## How it works
 
