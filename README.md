@@ -1,6 +1,9 @@
 # Two-Way FPGA Morse Code Translator
 
-Boston University · EC311 Introduction to Digital Logic Design · Fall 2026
+**Boston University — EC311: Digital Logic Design**\
+**Fall 2026 | Final Project**
+
+**Team Members:** Pasha Mirghavamedin, Zuheyb Mohamud, and Mohammed Sunbul
 
 ![Verilog](https://img.shields.io/badge/RTL-Verilog-137477) ![Nexys A7-100T](https://img.shields.io/badge/FPGA-Nexys%20A7--100T-364e70) ![Python 3](https://img.shields.io/badge/Host-Python%203-315a8c)
 
@@ -22,9 +25,9 @@ We built a translator that works in two directions. Enter dots and dashes with t
 
 | Project section | Team member | What it does |
 | --- | --- | --- |
-| [1. Buttons and control](docs/input_and_control.md) | Pasha | Cleans up button presses, builds the current letter, updates the LEDs, and starts transmission when Enter is pressed. |
-| [2. Decoder and storage](docs/encoding_and_decoding.md) | Zuheyb | Looks up each completed Morse letter and stores up to 32 characters, including spaces. |
-| [3. UART and laptop](docs/uart_protocol.md) | Mohammed | Sends messages over USB UART at 9600 baud. The [Python program](docs/python_interface.md) displays decoded text and plays returned Morse code. |
+| [1. Buttons and control](docs/input_and_control.md) | Pasha Mirghavamedin | Cleans up button presses, builds the current letter, updates the LEDs, and starts transmission when Enter is pressed. |
+| [2. Decoder and storage](docs/encoding_and_decoding.md) | Zuheyb Mohamud | Looks up each completed Morse letter and stores up to 32 characters, including spaces. |
+| [3. UART and laptop](docs/uart_protocol.md) | Mohammed Sunbul | Sends messages over USB UART at 9600 baud. The [Python program](docs/python_interface.md) displays decoded text and plays returned Morse code. |
 
 See [system architecture](docs/architecture.md) for the two signal paths and their Verilog modules.
 
