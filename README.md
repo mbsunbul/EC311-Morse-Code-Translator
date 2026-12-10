@@ -21,7 +21,7 @@ We built a translator that works in two directions. Enter dots and dashes with t
 
 ![Presentation block diagram showing Buttons and control, Decoder and storage, and UART and laptop](docs/images/presentation-block-diagram.svg)
 
-*Block diagram from slide 7.*
+*Expanded system block diagram based on slide 7 of our presentation.*
 
 | Project section | Team member | What it does |
 | --- | --- | --- |

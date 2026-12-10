@@ -1,26 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 191 925 328" role="img" aria-labelledby="title"><title id="title">Diagram extracted from presentation slide 7</title><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#42627a"/></marker></defs><rect x="35" y="191" width="925" height="328" rx="10" fill="#f5f8fa"/><g font-family="system-ui, sans-serif" text-anchor="middle">
-<rect x="50" y="265" width="230" height="100" rx="9" fill="#dce9f5" stroke="#8295a6"/>
-<text x="165" y="303" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">1. Buttons + control</text>
-<text x="165" y="327" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">Pasha</text>
-<rect x="385" y="265" width="230" height="100" rx="9" fill="#dce9f5" stroke="#8295a6"/>
-<text x="500" y="303" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">2. Decoder + storage</text>
-<text x="500" y="327" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">Zuheyb</text>
-<rect x="720" y="265" width="230" height="100" rx="9" fill="#dce9f5" stroke="#8295a6"/>
-<text x="835" y="303" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">3. UART + laptop</text>
-<text x="835" y="327" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">Mohammed</text>
-<rect x="50" y="215" width="230" height="32" rx="9" fill="#dce9f5" stroke="#8295a6"/>
-<text x="165" y="231" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">5 buttons</text>
-<path d="M165 247L165 263" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
-<path d="M282 315L383 315" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
-<text x="332.5" y="297.5" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">dots + dashes</text>
-<path d="M617 315L718 315" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
-<text x="667.5" y="297.5" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">message</text>
-<path d="M165 365L165 410" stroke="#42627a" stroke-width="1.7"/>
-<path d="M165 410L760 410" stroke="#42627a" stroke-width="1.7"/>
-<path d="M760 410L760 367" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
-<text x="490" y="427.5" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">"send" when Enter is pressed</text>
-<rect x="720" y="460" width="230" height="45" rx="9" fill="#dce9f5" stroke="#8295a6"/>
-<text x="835" y="482.5" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">Laptop (Python)</text>
-<path d="M855 367L855 458" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
-<path d="M890 458L890 367" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 478" role="img" aria-labelledby="title description">
+  <title id="title">Two-way FPGA Morse Code Translator block diagram</title>
+  <desc id="description">On the FPGA, Pasha's button and control logic drives the LEDs and sends a Morse pattern to Zuheyb's decoder and message storage. Mohammed's UART bridge sends decoded text to the laptop. In the reverse direction, the laptop sends typed English over USB UART. The FPGA bridge passes each character to the Morse encoder and sends its pattern and length back to Python for display and audio playback.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#42627a"/>
+    </marker>
+    <style>
+      text { font-family: Arial, "Segoe UI", sans-serif; text-anchor: middle; fill: #12263a; }
+      .area { fill: #fff; stroke: #8295a6; stroke-width: 1.25; }
+      .block { fill: #dce9f5; stroke: #8295a6; }
+      .rule { stroke: #dce9f5; }
+      .flow { fill: none; stroke: #42627a; stroke-width: 1.7; marker-end: url(#arrow); }
+      .heading { font-size: 20px; font-weight: 700; }
+      .section { font-size: 17px; font-weight: 700; }
+      .label { font-size: 15px; font-weight: 700; }
+      .detail { font-size: 13px; }
+      .direction { font-size: 12px; fill: #42627a; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="478" rx="14" fill="#f5f8fa"/>
+  <rect class="area" x="20" y="17" width="756" height="444" rx="12"/>
+  <rect class="area" x="970" y="17" width="210" height="444" rx="12"/>
+  <text class="heading" x="398" y="45">Nexys A7-100T FPGA</text>
+  <text class="heading" x="1075" y="45">Laptop</text>
+  <text class="detail" x="1075" y="67">Python interface</text>
+  <path class="rule" d="M39 58H757M989 82H1161"/>
+
+  <text class="section" x="138" y="83">1. Buttons + control</text>
+  <text class="detail" x="138" y="102">Pasha</text>
+  <text class="section" x="395" y="83">2. Decoder + storage</text>
+  <text class="detail" x="395" y="102">Zuheyb</text>
+  <text class="section" x="679" y="83">3. UART + laptop</text>
+  <text class="detail" x="679" y="102">Mohammed</text>
+
+  <rect class="block" x="46" y="114" width="184" height="29" rx="8"/>
+  <text class="detail" x="138" y="133">Five push buttons</text>
+  <path class="flow" d="M138 143V158"/>
+  <rect class="block" x="46" y="160" width="184" height="64" rx="8"/>
+  <text class="label" x="138" y="183">Letter builder + FSM</text>
+  <text class="detail" x="138" y="206">Dot, dash, and control</text>
+  <path class="flow" d="M138 224V264"/>
+  <rect class="block" x="46" y="266" width="184" height="53" rx="8"/>
+  <text class="label" x="138" y="288">LED feedback</text>
+  <text class="detail" x="138" y="307">Pattern, length, and busy</text>
+
+  <path class="flow" d="M230 189H303"/>
+  <text class="detail" x="267" y="178">Morse input</text>
+  <rect class="block" x="305" y="156" width="180" height="68" rx="8"/>
+  <text class="label" x="395" y="184" style="font-size: 14px">Morse decoder + storage</text>
+  <text class="detail" x="395" y="205">32-character buffer</text>
+  <path class="flow" d="M485 189H595"/>
+  <text class="detail" x="540" y="178">Stored ASCII</text>
+
+  <rect class="block" x="305" y="269" width="180" height="101" rx="8"/>
+  <text class="label" x="395" y="314">Morse encoder</text>
+  <text class="detail" x="395" y="336">ASCII to pattern + length</text>
+  <path class="flow" d="M597 286H487"/>
+  <text class="detail" x="541" y="275">ASCII character</text>
+  <path class="flow" d="M485 352H595"/>
+  <text class="detail" x="541" y="341">Pattern + length</text>
+
+  <rect class="block" x="597" y="156" width="164" height="214" rx="8"/>
+  <text class="label" x="679" y="237">UART bridge</text>
+  <text class="detail" x="679" y="259">Transmit and receive</text>
+  <path class="flow" stroke-dasharray="5 4" d="M46 211H33V414H679V372"/>
+  <text class="detail" x="356" y="435">Enter requests a send via the top module</text>
+
+  <text class="label" x="873" y="125">USB UART · 9600 baud</text>
+  <path class="flow" d="M761 189H986"/>
+  <text class="label" x="873" y="177">Decoded ASCII text</text>
+  <text class="direction" x="873" y="207">FPGA to laptop</text>
+  <path class="flow" d="M988 286H763"/>
+  <text class="label" x="873" y="274">English ASCII text</text>
+  <text class="direction" x="873" y="304">Laptop to FPGA</text>
+  <path class="flow" d="M761 352H986"/>
+  <text class="label" x="873" y="340">Morse pattern + length</text>
+  <text class="direction" x="873" y="370">FPGA to laptop</text>
+
+  <rect class="block" x="988" y="164" width="174" height="51" rx="8"/>
+  <text class="label" x="1075" y="195">Display decoded text</text>
+  <rect class="block" x="988" y="261" width="174" height="51" rx="8"/>
+  <text class="label" x="1075" y="292">Type English text</text>
+  <rect class="block" x="988" y="328" width="174" height="51" rx="8"/>
+  <text class="label" x="1075" y="359">Show Morse symbols</text>
+  <path class="flow" d="M1075 379V407"/>
+  <rect class="block" x="988" y="409" width="174" height="36" rx="8"/>
+  <text class="label" x="1075" y="432">Play Morse audio</text>
+</svg>
