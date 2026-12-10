@@ -1,0 +1,18 @@
+Vivado XSim 2024.1 | control_fsm_tb
+Time resolution is 1 ps
+run -all
+t=0 state=00 enter=0 send_done=0 | typing=1 send_msg=0 busy=0 clear_msg=0
+t=40000 state=00 enter=1 send_done=0 | typing=1 send_msg=0 busy=0 clear_msg=0
+t=45000 state=01 enter=1 send_done=0 | typing=0 send_msg=1 busy=0 clear_msg=0
+t=50000 state=01 enter=0 send_done=0 | typing=0 send_msg=1 busy=0 clear_msg=0
+t=55000 state=10 enter=0 send_done=0 | typing=0 send_msg=0 busy=1 clear_msg=0
+t=100000 state=10 enter=0 send_done=1 | typing=0 send_msg=0 busy=1 clear_msg=0
+t=105000 state=11 enter=0 send_done=1 | typing=0 send_msg=0 busy=0 clear_msg=1
+t=110000 state=11 enter=0 send_done=0 | typing=0 send_msg=0 busy=0 clear_msg=1
+t=115000 state=00 enter=0 send_done=0 | typing=1 send_msg=0 busy=0 clear_msg=0
+t=150000 state=00 enter=1 send_done=0 | typing=1 send_msg=0 busy=0 clear_msg=0
+t=155000 state=01 enter=1 send_done=0 | typing=0 send_msg=1 busy=0 clear_msg=0
+t=160000 state=01 enter=0 send_done=0 | typing=0 send_msg=1 busy=0 clear_msg=0
+t=165000 state=10 enter=0 send_done=0 | typing=0 send_msg=0 busy=1 clear_msg=0
+t=180000 state=00 enter=0 send_done=0 | typing=1 send_msg=0 busy=0 clear_msg=0
+$finish called at time : 210 ns : File "control_fsm_tb.v" Line 32

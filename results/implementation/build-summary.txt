@@ -1,0 +1,13 @@
+Vivado batch log excerpts from vivado/build.tcl
+
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+WARNING: [Synth 8-7137] Register pc_message_reg in module part3_uart_bridge has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code
+WARNING: [Synth 8-4767] Trying to implement RAM 'pc_message_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+synth_design completed successfully
+opt_design completed successfully
+place_design completed successfully
+route_design completed successfully
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 1 Warnings
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+write_bitstream completed successfully

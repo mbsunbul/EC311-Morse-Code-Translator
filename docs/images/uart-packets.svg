@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 210" role="img" aria-labelledby="title"><title id="title">UART transaction examples</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#087d84"/></marker></defs><rect width="1040" height="210" rx="16" fill="#eff7fa"/><g font-family="system-ui,sans-serif" text-anchor="middle" fill="#15354d">
+<text x="520" y="39" font-size="24" font-weight="700">UART transaction examples</text>
+<rect x="20.0" y="76" width="301.3333333333333" height="73" rx="9" fill="#ffffff" stroke="#7898aa"/><text x="170.66666666666666" y="105" font-size="16" font-weight="700">Host request</text><text x="170.66666666666666" y="130" font-size="14">02 41 03  →  FPGA</text>
+<path d="M323.3333333333333 113H347.3333333333333" stroke="#087d84" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="353.3333333333333" y="76" width="301.3333333333333" height="73" rx="9" fill="#ffffff" stroke="#7898aa"/><text x="504.0" y="105" font-size="16" font-weight="700">Morse response</text><text x="504.0" y="130" font-size="14">A1 01 02 A2  →  host</text>
+<path d="M656.6666666666666 113H680.6666666666666" stroke="#087d84" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="686.6666666666666" y="76" width="301.3333333333333" height="73" rx="9" fill="#ffffff" stroke="#7898aa"/><text x="837.3333333333333" y="105" font-size="16" font-weight="700">Button message</text><text x="837.3333333333333" y="130" font-size="14">B1 41 B2  →  host</text>
+<text x="520" y="185" font-size="14">Examples encode and decode A (.-). Each byte uses a low start bit, 8 LSB-first data bits, and a high stop bit.</text></g></svg>

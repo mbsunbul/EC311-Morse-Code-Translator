@@ -1,0 +1,12 @@
+Vivado XSim 2024.1 | sections_1_2_tb
+Time resolution is 1 ps
+run -all
+While typing S: pattern=00000 length=3 letter=S LEDs=0000000000000111
+Before Enter (expect SOS HI):
+msg_len=6 message="SOS HI"
+After Enter: sends=1 busy=1 (expect 1 and 1)
+Pressed buttons while busy (expect still SOS HI):
+msg_len=6 message="SOS HI"
+After send_done: clears=1 busy=0 (expect 1 and 0)
+msg_len=0 message=""
+$finish called at time : 21232 ns : File "sections_1_2_tb.v" Line 86

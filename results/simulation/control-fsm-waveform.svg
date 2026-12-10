@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="title"><title id="title">Control FSM trace</title><rect width="900" height="280" rx="12" fill="#eff7fa"/><g font-family="system-ui,sans-serif" fill="#15354d"><text x="24" y="29" font-size="18" font-weight="700">Control FSM waveform from XSim monitor output</text>
+<path d="M125.0 47V240" stroke="#b8cbd5"/><text x="125.0" y="259" text-anchor="middle" font-size="11">0</text>
+<path d="M230.0 47V240" stroke="#b8cbd5"/><text x="230.0" y="259" text-anchor="middle" font-size="11">30</text>
+<path d="M335.0 47V240" stroke="#b8cbd5"/><text x="335.0" y="259" text-anchor="middle" font-size="11">60</text>
+<path d="M440.0 47V240" stroke="#b8cbd5"/><text x="440.0" y="259" text-anchor="middle" font-size="11">90</text>
+<path d="M545.0 47V240" stroke="#b8cbd5"/><text x="545.0" y="259" text-anchor="middle" font-size="11">120</text>
+<path d="M650.0 47V240" stroke="#b8cbd5"/><text x="650.0" y="259" text-anchor="middle" font-size="11">150</text>
+<path d="M755.0 47V240" stroke="#b8cbd5"/><text x="755.0" y="259" text-anchor="middle" font-size="11">180</text>
+<path d="M860.0 47V240" stroke="#b8cbd5"/><text x="860.0" y="259" text-anchor="middle" font-size="11">210</text>
+<text x="24" y="73" font-size="13">enter</text>
+<path d="M125.0 73 H265.0 V60 H300.0 V73 H650.0 V60 H685.0 V73 H860.0" stroke="#087d84" stroke-width="2" fill="none"/>
+<text x="24" y="103" font-size="13">send_done</text>
+<path d="M125.0 103 H475.0 V90 H510.0 V103 H860.0" stroke="#087d84" stroke-width="2" fill="none"/>
+<text x="24" y="133" font-size="13">typing</text>
+<path d="M125.0 120 H282.5 V133 H527.5 V120 H667.5 V133 H755.0 V120 H860.0" stroke="#087d84" stroke-width="2" fill="none"/>
+<text x="24" y="163" font-size="13">send_msg</text>
+<path d="M125.0 163 H282.5 V150 H317.5 V163 H667.5 V150 H702.5 V163 H860.0" stroke="#087d84" stroke-width="2" fill="none"/>
+<text x="24" y="193" font-size="13">busy</text>
+<path d="M125.0 193 H317.5 V180 H492.5 V193 H702.5 V180 H755.0 V193 H860.0" stroke="#087d84" stroke-width="2" fill="none"/>
+<text x="24" y="223" font-size="13">clear_msg</text>
+<path d="M125.0 223 H492.5 V210 H527.5 V223 H860.0" stroke="#087d84" stroke-width="2" fill="none"/>
+<text x="860" y="259" font-size="11">ns</text></g></svg>

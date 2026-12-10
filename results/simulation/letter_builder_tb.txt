@@ -1,0 +1,22 @@
+Vivado XSim 2024.1 | letter_builder_tb
+Time resolution is 1 ps
+run -all
+t=0 pattern=00000 length=0
+t=35000 pattern=00000 length=1
+t=55000 pattern=00001 length=2
+t=75000 pattern=00000 length=0
+t=95000 pattern=00001 length=1
+t=115000 pattern=00010 length=2
+t=135000 pattern=00100 length=3
+t=155000 pattern=01000 length=4
+t=175000 pattern=00000 length=0
+t=195000 pattern=00001 length=1
+t=215000 pattern=00011 length=2
+t=235000 pattern=00111 length=3
+t=255000 pattern=01111 length=4
+t=275000 pattern=11111 length=5
+t=315000 pattern=00000 length=0
+t=335000 pattern=00001 length=1
+t=355000 pattern=00011 length=2
+t=370000 pattern=00000 length=0
+$finish called at time : 400 ns : File "letter_builder_tb.v" Line 41

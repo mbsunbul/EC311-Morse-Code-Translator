@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 210" role="img" aria-labelledby="title"><title id="title">Laptop → FPGA → laptop</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#087d84"/></marker></defs><rect width="1040" height="210" rx="16" fill="#eff7fa"/><g font-family="system-ui,sans-serif" text-anchor="middle" fill="#15354d">
+<text x="520" y="39" font-size="24" font-weight="700">Laptop → FPGA → laptop</text>
+<rect x="20.0" y="76" width="218.0" height="73" rx="9" fill="#ffffff" stroke="#7898aa"/><text x="129.0" y="105" font-size="16" font-weight="700">Python request</text><text x="129.0" y="130" font-size="14">02 … ASCII … 03</text>
+<path d="M240.0 113H264.0" stroke="#087d84" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="270.0" y="76" width="218.0" height="73" rx="9" fill="#ffffff" stroke="#7898aa"/><text x="379.0" y="105" font-size="16" font-weight="700">Bridge receive</text><text x="379.0" y="130" font-size="14">Uppercase letters and spaces</text>
+<path d="M490.0 113H514.0" stroke="#087d84" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="520.0" y="76" width="218.0" height="73" rx="9" fill="#ffffff" stroke="#7898aa"/><text x="629.0" y="105" font-size="16" font-weight="700">Morse encoder</text><text x="629.0" y="130" font-size="14">ASCII → pattern and length</text>
+<path d="M740.0 113H764.0" stroke="#087d84" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="770.0" y="76" width="218.0" height="73" rx="9" fill="#ffffff" stroke="#7898aa"/><text x="879.0" y="105" font-size="16" font-weight="700">Python response</text><text x="879.0" y="130" font-size="14">A1 … pairs … A2 → audio</text>
+<text x="520" y="185" font-size="14">Each returned pair contains two bytes. The laptop displays the symbols and plays the audio.</text></g></svg>

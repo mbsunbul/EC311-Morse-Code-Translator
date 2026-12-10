@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 191 925 328" role="img" aria-labelledby="title"><title id="title">Diagram extracted from presentation slide 7</title><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#42627a"/></marker></defs><rect x="35" y="191" width="925" height="328" rx="10" fill="#f5f8fa"/><g font-family="system-ui, sans-serif" text-anchor="middle">
+<rect x="50" y="265" width="230" height="100" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="165" y="303" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">1. Buttons + control</text>
+<text x="165" y="327" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">Pasha</text>
+<rect x="385" y="265" width="230" height="100" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="500" y="303" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">2. Decoder + storage</text>
+<text x="500" y="327" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">Zuheyb</text>
+<rect x="720" y="265" width="230" height="100" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="835" y="303" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">3. UART + laptop</text>
+<text x="835" y="327" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">Mohammed</text>
+<rect x="50" y="215" width="230" height="32" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="165" y="231" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">5 buttons</text>
+<path d="M165 247L165 263" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
+<path d="M282 315L383 315" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="332.5" y="297.5" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">dots + dashes</text>
+<path d="M617 315L718 315" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="667.5" y="297.5" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">message</text>
+<path d="M165 365L165 410" stroke="#42627a" stroke-width="1.7"/>
+<path d="M165 410L760 410" stroke="#42627a" stroke-width="1.7"/>
+<path d="M760 410L760 367" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
+<text x="490" y="427.5" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">"send" when Enter is pressed</text>
+<rect x="720" y="460" width="230" height="45" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="835" y="482.5" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">Laptop (Python)</text>
+<path d="M855 367L855 458" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
+<path d="M890 458L890 367" stroke="#42627a" stroke-width="1.7" marker-end="url(#arr)"/>
+</g></svg>

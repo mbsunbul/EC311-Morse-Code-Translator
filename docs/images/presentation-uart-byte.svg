@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 276 925 153" role="img" aria-labelledby="title"><title id="title">Diagram extracted from presentation slide 10</title><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#42627a"/></marker></defs><rect x="35" y="276" width="925" height="153" rx="10" fill="#f5f8fa"/><g font-family="system-ui, sans-serif" text-anchor="middle">
+<text x="500" y="298.371" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">How the letter "A" is sent</text>
+<rect x="50" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="90.9941" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">0</text>
+<text x="90.9941" y="400.877" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">start</text>
+<rect x="140" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="180.994" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">1</text>
+<rect x="230" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="270.994" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">0</text>
+<rect x="320" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="360.994" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">0</text>
+<rect x="410" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="450.994" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">0</text>
+<rect x="500" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="540.994" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">0</text>
+<rect x="590" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="630.994" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">0</text>
+<rect x="680" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="720.994" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">1</text>
+<rect x="770" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="810.994" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">0</text>
+<rect x="860" y="323.377" width="81.9882" height="60.0066" rx="9" fill="#dce9f5" stroke="#8295a6"/>
+<text x="900.994" y="353.38" dominant-baseline="middle" font-size="20" font-weight="700" fill="#12263a">1</text>
+<text x="900.994" y="400.877" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">stop</text>
+<text x="495.003" y="400.877" dominant-baseline="middle" font-size="15" font-weight="400" fill="#12263a">8 data bits</text>
+</g></svg>

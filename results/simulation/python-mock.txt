@@ -1,0 +1,3 @@
+PASS: uppercase normalization, invalid-input checks, 32-byte limit, and request framing
+PASS: ASCII and Morse frame parsing, multiple frames, and formatting
+PASS: mocked tone frequency, duration, and symbol/letter/word gaps
