@@ -1,0 +1,41 @@
+# Local course handout
+/EC311_Fall2026_Project*.pdf
+
+# Vivado projects, implementation outputs, and simulator work files
+/.vivado/
+/vivado_project/
+.Xil/
+xsim.dir/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.xpr
+*.jou
+*.log
+*.pb
+*.wdb
+*.wcfg
+*.dcp
+*.bit
+*.ltx
+*.str
+*.backup
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor, Office, and OS temporary files
+~$*
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
